@@ -14,6 +14,7 @@ alias cg='() { cd ~/Documents/GitHub/$1 }'
 
 alias ldc='lazydocker'
 alias lg='lazygit'
+alias g='git'
 
 # replace vscode with zed
 alias code='zed'
