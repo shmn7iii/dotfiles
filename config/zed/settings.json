@@ -1,0 +1,176 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+  // ─── Appearance ───────────────────────────────────────────
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "theme": "JetBrains Dark",
+  "ui_font_size": 16.0,
+  "buffer_font_size": 16.0,
+  "buffer_font_family": "Cica",
+  "buffer_font_weight": 400.0,
+  "minimap": {
+    "show": "always",
+  },
+  // ─── Editor ───────────────────────────────────────────────
+  "show_whitespaces": "all",
+  "indent_guides": {
+    "coloring": "indent_aware",
+  },
+  "autosave": "on_window_change",
+  "format_on_save": "on",
+  "base_keymap": "JetBrains",
+  // ─── UI Panels ────────────────────────────────────────────
+  "use_system_window_tabs": false,
+  "cli_default_open_behavior": "new_window",
+  "tabs": {
+    "file_icons": false,
+    "git_status": true,
+  },
+  "tab_bar": {
+    "show": true,
+    "show_pinned_tabs_in_separate_row": false,
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": true,
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_onboarding_banner": false,
+    "show_project_items": true,
+    "show_branch_status_icon": false,
+  },
+  "toolbar": {
+    "code_actions": false,
+    "agent_review": false,
+    "selections_menu": true,
+    "quick_actions": true,
+  },
+  "status_bar": {
+    "active_language_button": true,
+    "show_active_file": false,
+    "line_endings_button": false,
+    "cursor_position_button": true,
+  },
+  "project_panel": {
+    "button": true,
+    "dock": "left",
+    "hide_root": false,
+    "bold_folder_labels": false,
+    "indent_size": 18.0,
+    "default_width": 360.0,
+    "git_status_indicator": false,
+    "diagnostic_badges": false,
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "right",
+  },
+  "git_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "agent": {
+    "button": false,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "debugger": {
+    "button": false,
+  },
+  "diagnostics": {
+    "button": false,
+  },
+  "search": {
+    "button": false,
+  },
+  // ─── Languages ────────────────────────────────────────────
+  "languages": {
+    "Go": {
+      "tab_size": 4,
+      "hard_tabs": true,
+      "preferred_line_length": 120,
+      "soft_wrap": "none",
+      "formatter": "language_server",
+      "format_on_save": "on",
+      "enable_language_server": true,
+      "language_servers": ["gopls"],
+      "show_completions_on_input": true,
+      "show_completion_documentation": true,
+      "colorize_brackets": true,
+    },
+    "TypeScript": {
+      "tab_size": 2,
+      "hard_tabs": false,
+      "preferred_line_length": 120,
+      "soft_wrap": "none",
+      "formatter": "prettier",
+      "format_on_save": "on",
+      "enable_language_server": true,
+      "language_servers": ["typescript-language-server"],
+      "show_completions_on_input": true,
+      "show_completion_documentation": true,
+      "colorize_brackets": true,
+    },
+    "Ruby": {
+      "tab_size": 2,
+      "hard_tabs": false,
+      "preferred_line_length": 120,
+      "soft_wrap": "none",
+      "formatter": "language_server",
+      "format_on_save": "on",
+      "enable_language_server": true,
+      "language_servers": ["ruby-lsp", "!solargraph"],
+      "show_completions_on_input": true,
+      "show_completion_documentation": true,
+      "colorize_brackets": true,
+    },
+  },
+  // ─── LSP ──────────────────────────────────────────────────
+  "lsp": {
+    "ruby-lsp": {
+      "initialization_options": {
+        "formatter": "rubocop",
+      },
+    },
+  },
+  // ─── Tools ────────────────────────────────────────────────
+  "git": {
+    "inline_blame": {
+      "enabled": false,
+    },
+  },
+  "terminal": {
+    "button": false,
+    "toolbar": {
+      "breadcrumbs": false,
+    },
+    "default_height": 680.0,
+    "show_count_badge": false,
+    "line_height": {
+      "custom": 0,
+    },
+  },
+  // ─── System ───────────────────────────────────────────────
+  "proxy": "",
+  "disable_ai": true,
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+}
