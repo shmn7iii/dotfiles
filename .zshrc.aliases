@@ -10,6 +10,6 @@ alias cd="cdls"
 alias cg='() { cd ~/Documents/GitHub/$1 }'
 
 # make directory and cd
-alias mkdir='() { mkdir -p $1 && cd $1 }'
+# alias mkdir='() { mkdir -p $1 && cd $1 }'
 
 alias ldc='lazydocker'
