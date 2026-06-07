@@ -1,0 +1,42 @@
+# font
+font-family = Cica
+font-size = 20
+
+# theme
+background-opacity = 0.9
+background-blur-radius = 20
+
+# window
+window-height = 25
+window-width = 115
+window-padding-x = 20
+window-padding-y = 5
+
+# cursor
+cursor-style = bar
+shell-integration-features = no-cursor
+
+# quick terminal
+quick-terminal-position = center
+quick-terminal-screen = mouse
+quick-terminal-animation-duration = 0
+quick-terminal-autohide = true
+
+# keybind
+keybind = global:control+o=toggle_quick_terminal
+
+# other
+copy-on-select = true
+unfocused-split-opacity = 0.5
+
+
+# macOS
+macos-titlebar-style = transparent
+macos-titlebar-proxy-icon = hidden
+macos-icon = custom-style
+macos-icon-ghost-color = ffffff
+macos-icon-screen-color = 000000
+
+
+# tmp
+# keybind = control+r=reload_config
